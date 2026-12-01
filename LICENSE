@@ -1,0 +1,14 @@
+Copyright (c) 2025 Krish Patel and Solomon Oluwole-Giwa
+
+The game logic in this repository — including Player, Food, the
+GameMechs gameplay, objPosArrayList, and the main loop in
+Project.cpp — was written by Krish Patel and Solomon Oluwole-Giwa.
+
+MacUILib and the starting class scaffolding were originally
+provided as starter material for COE 2SH4, Department of Electrical
+and Computer Engineering, McMaster University.
+
+Permission is granted, for the portions authored by Krish Patel and
+Solomon Oluwole-Giwa, to use, copy, modify, and distribute this
+software with or without fee, provided that this notice is retained.
+The software is provided "as is", without warranty of any kind.

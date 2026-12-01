@@ -1,3 +1,11 @@
 # Ignore all the object files
 *.o
 *.exe
+
+# Build outputs
+Project
+ALTester
+
+# OS
+.DS_Store
+Thumbs.db
